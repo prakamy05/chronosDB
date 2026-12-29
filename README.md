@@ -15,21 +15,7 @@
 
 ---
 
-## 📌 Table of Contents
 
-1. [Project Overview](#-project-overview)
-2. [Installation & Build Guide](#-installation--build-guide)
-3. [Running ChronosDB & Ways to Use](#-running-chronosdb--ways-to-use)
-4. [Supported SQL Commands](#-supported-sql-commands)
-5. [System Features](#-system-features)
-6. [Architecture Blueprint](#-architecture-blueprint)
-7. [Project Directory Layout](#-project-directory-layout)
-8. [Subsystem Implementation Details](#-subsystem-implementation-details)
-9. [Technologies & Core Concepts](#-technologies--core-concepts)
-10. [Current Project Scope](#-current-project-scope)
-11. [Future Scope](#-future-scope)
-
----
 
 # 📖 Project Overview
 
